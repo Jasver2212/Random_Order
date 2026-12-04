@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 rand = "0.10.4"
-rust_decimal = { version = "1.43.0", features = ["macros"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
